@@ -1,0 +1,5 @@
+user mtk
+topic readwrite 1/+/#
+topic readwrite api/status
+topic readwrite api/ack/#
+topic read api/cmd/#

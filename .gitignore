@@ -1,0 +1,20 @@
+# Certificates (TLS)
+
+certs/
+*.pem
+*.crt
+*.key
+
+# Logs
+
+log/
+*.log
+
+# Backups / temp
+
+*.save
+
+# Docker/ OS
+
+.DS_Store
+.vscode/
